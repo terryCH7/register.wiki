@@ -1,4 +1,4 @@
-가입자 내역이에요.
+메인풀 가입자 내역이에요.
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
